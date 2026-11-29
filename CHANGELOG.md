@@ -1,5 +1,14 @@
 # Lịch sử cập nhật
 
+## 2.0.1
+
+- **Khôi phục bố cục làm việc.** Tự động mở lại các tab project và khung soạn thảo song song sau khi khởi động lại ứng dụng; dọn trạng thái khi đóng hết project hoặc xoá project.
+- **Ổn định soạn thảo song song.** Sửa lỗi mất chỉnh sửa khi đóng tab ở khung chính trong lúc khung phụ đang mở cùng file; tách lịch sử hoàn tác (`Ctrl + Z`) khi đồng bộ nội dung giữa hai khung.
+- **Sửa lỗi chuyển project & đa cửa sổ.** Sửa phím `Enter` trên nút `Split`/`Window` trong hộp thoại chuyển project, xử lý sạch lỗi khi tải project, lưu và cảnh báo khi mở trùng project ở cửa sổ mới.
+- **Tối ưu bộ nhớ và Discord Rich Presence.** Giới hạn bộ nhớ giữ bản build theo LRU, dọn bản build khi xoá/đổi tên file hoặc project, và sửa lỗi bỏ sót lần cập nhật trạng thái Discord khi đổi ngữ cảnh đồng thời.
+
+**Google Drive vẫn đang trong quá trình phát triển.** Bộ cài công khai 2.0.1 chưa kèm cấu hình kết nối Google Drive.
+
 ## 2.0.0
 
 - **Làm việc với nhiều project.** Mở nhiều project trong một cửa sổ và chuyển qua lại mà vẫn giữ các tài liệu đang soạn.

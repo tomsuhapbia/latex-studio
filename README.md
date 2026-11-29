@@ -2,16 +2,16 @@
 
 Soạn thảo LaTeX và xem PDF ngay trong một cửa sổ Windows.
 
-[Tải bộ cài Windows x64 2.0.0](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.0.0/LaTeXStudio-Setup-2.0.0.exe) · [SHA-256](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.0.0/SHA256SUMS-2.0.0.txt) · [Các phiên bản](https://github.com/tomsuhapbia/latex-studio/releases) · [Lịch sử cập nhật](CHANGELOG.md)
+[Tải bộ cài Windows x64 2.0.1](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.0.1/LaTeXStudio-Setup-2.0.1.exe) · [SHA-256](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.0.1/SHA256SUMS-2.0.1.txt) · [Các phiên bản](https://github.com/tomsuhapbia/latex-studio/releases) · [Lịch sử cập nhật](CHANGELOG.md)
 
 **Google Drive vẫn đang trong quá trình phát triển.** Bộ cài công khai chưa kèm cấu hình kết nối. Dùng **Export PDF** rồi tải file lên Drive thủ công nếu cần.
 
-## Có gì mới trong 2.0.0?
+## Có gì mới trong 2.0.1?
 
-- **Làm việc với nhiều project.** Mở nhiều project trong một cửa sổ và chuyển qua lại mà vẫn giữ các tài liệu đang soạn.
-- **Soạn thảo song song.** Mở hai tài liệu cạnh nhau để đối chiếu, sửa nội dung và xem PDF ngay trong cùng cửa sổ.
-- **Hiệu năng soạn thảo.** Mở lại nhiều tài liệu nhanh hơn và xử lý ổn định hơn khi chỉnh sửa ở hai khung.
-- **Chia sẻ hoạt động trên Discord.** Xem trước trạng thái hiển thị trên Discord và theo dõi thời lượng phiên làm việc khi chuyển project.
+- **Làm việc với nhiều project và tự khôi phục bố cục.** Mở nhiều project trong một cửa sổ, chuyển qua lại mà vẫn giữ tài liệu đang soạn và tự động khôi phục các tab/khung chia đôi khi mở lại ứng dụng.
+- **Soạn thảo song song ổn định hơn.** Mở hai tài liệu cạnh nhau để đối chiếu, sửa nội dung và xem PDF trong cùng cửa sổ; giữ an toàn bản sửa khi đóng tab dùng chung và tách lịch sử hoàn tác giữa hai khung.
+- **Chia sẻ hoạt động trên Discord.** Xem trước trạng thái hiển thị trên Discord, giữ đồng hồ thời lượng phiên chạy liên tục khi chuyển project và đồng bộ tin cậy hơn.
+- **Quản lý tài nguyên tốt hơn.** Giới hạn bộ nhớ giữ bản build gần nhất theo LRU và dọn sạch trạng thái khi đóng, đổi tên hoặc xoá file/project.
 
 ## Tính năng
 
