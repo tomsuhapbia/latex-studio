@@ -1,5 +1,14 @@
 # Lịch sử cập nhật
 
+## 2.0.0
+
+- **Làm việc với nhiều project.** Mở nhiều project trong một cửa sổ và chuyển qua lại mà vẫn giữ các tài liệu đang soạn.
+- **Soạn thảo song song.** Mở hai tài liệu cạnh nhau để đối chiếu, sửa nội dung và xem PDF ngay trong cùng cửa sổ.
+- **Chia sẻ hoạt động trên Discord.** Xem trước trạng thái hiển thị trên Discord và theo dõi thời lượng phiên làm việc khi chuyển project.
+- Cải thiện tốc độ mở lại nhiều tài liệu và xử lý thay đổi khi làm việc ở hai khung soạn thảo.
+
+**Google Drive vẫn đang trong quá trình phát triển.** Bộ cài công khai 2.0.0 chưa kèm cấu hình kết nối Google Drive.
+
 ## 1.2.4 — Cập nhật ngày 26/11/2026
 
 [Ghi chú phát hành](https://github.com/tomsuhapbia/latex-studio/releases/tag/v1.2.4) · [Bộ cài Windows x64](https://github.com/tomsuhapbia/latex-studio/releases/download/v1.2.4/LaTeXStudio-Setup-1.2.4.exe) · [Tệp SHA-256](https://github.com/tomsuhapbia/latex-studio/releases/download/v1.2.4/SHA256SUMS-1.2.4.txt)
