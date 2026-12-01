@@ -1,5 +1,14 @@
 # Lịch sử cập nhật
 
+## 2.0.2
+
+- **Báo lỗi trực tiếp & Sửa nhanh 1-click (Inline Diagnostics & Quick Fix).** Đánh dấu lỗi/cảnh báo ngay trên dòng code trong editor, hiện tooltip giải thích kèm nút sửa nhanh cho các lỗi phổ biến (thiếu gói `amsmath`/`amssymb`/`graphicx`/`hyperref`…, thiếu mã hóa tiếng Việt `T5`, thiếu `\end{...}`, dấu `_` chưa escape).
+- **Trải nghiệm viết chuyên sâu.** Thêm nhảy đồng bộ tức thì từ dòng code sang vị trí tương ứng trên PDF (**Ctrl + J** hoặc nút trên thanh soạn thảo, không cần biên dịch lại), bộ đếm từ thông minh (bỏ qua lệnh LaTeX và chú thích) ở thanh dưới, và **Focus Mode** (**Alt + Shift + F**, thoát bằng **Esc**) để ẩn thanh bên khi tập trung viết.
+- **Xuất dự án linh hoạt (ZIP sạch / Thư mục / Tệp riêng lẻ).** Bổ sung hộp thoại xuất nguồn cho phép chọn xuất gói `.zip` sạch (tự bỏ `.aux`, `.log`, `.studio`), sao chép ra thư mục sạch hoặc lưu từng file lẻ, với tùy chọn lấy toàn bộ project hay đánh dấu chọn từng file/thư mục cụ thể.
+- **Tinh chỉnh giao diện & tối ưu độ mượt.** Thiết kế lại nút đóng tab dùng icon SVG sắc nét ẩn/hiện mượt khi rê chuột (tab chưa lưu hiển thị chấm tròn `•`), thêm đường phân cách dọc mảnh 1px giữa các khung, đồng bộ font hệ thống **Be Vietnam Pro** (thêm nét 600, nhịp chữ 400/500 thanh gọn như logo *LaTeX Studio*), tối ưu đường dẫn gõ phím O(1), cache mục lục `#outline`, cache preamble khi build, adaptive disk watch và lược bỏ bộ font Cyrillic dư thừa.
+
+**Google Drive vẫn đang trong quá trình phát triển.** Bộ cài công khai 2.0.2 chưa kèm cấu hình kết nối Google Drive.
+
 ## 2.0.1
 
 - **Khôi phục bố cục làm việc.** Tự động mở lại các tab project và khung soạn thảo song song sau khi khởi động lại ứng dụng; dọn trạng thái khi đóng hết project hoặc xoá project.

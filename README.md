@@ -2,22 +2,22 @@
 
 Soạn thảo LaTeX và xem PDF ngay trong một cửa sổ Windows.
 
-[Tải bộ cài Windows x64 2.0.1](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.0.1/LaTeXStudio-Setup-2.0.1.exe) · [SHA-256](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.0.1/SHA256SUMS-2.0.1.txt) · [Các phiên bản](https://github.com/tomsuhapbia/latex-studio/releases) · [Lịch sử cập nhật](CHANGELOG.md)
+[Tải bộ cài Windows x64 2.0.2](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.0.2/LaTeXStudio-Setup-2.0.2.exe) · [SHA-256](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.0.2/SHA256SUMS-2.0.2.txt) · [Các phiên bản](https://github.com/tomsuhapbia/latex-studio/releases) · [Lịch sử cập nhật](CHANGELOG.md)
 
 **Google Drive vẫn đang trong quá trình phát triển.** Bộ cài công khai chưa kèm cấu hình kết nối. Dùng **Export PDF** rồi tải file lên Drive thủ công nếu cần.
 
-## Có gì mới trong 2.0.1?
+## Có gì mới trong 2.0.2?
 
-- **Làm việc với nhiều project và tự khôi phục bố cục.** Mở nhiều project trong một cửa sổ, chuyển qua lại mà vẫn giữ tài liệu đang soạn và tự động khôi phục các tab/khung chia đôi khi mở lại ứng dụng.
-- **Soạn thảo song song ổn định hơn.** Mở hai tài liệu cạnh nhau để đối chiếu, sửa nội dung và xem PDF trong cùng cửa sổ; giữ an toàn bản sửa khi đóng tab dùng chung và tách lịch sử hoàn tác giữa hai khung.
-- **Chia sẻ hoạt động trên Discord.** Xem trước trạng thái hiển thị trên Discord, giữ đồng hồ thời lượng phiên chạy liên tục khi chuyển project và đồng bộ tin cậy hơn.
-- **Quản lý tài nguyên tốt hơn.** Giới hạn bộ nhớ giữ bản build gần nhất theo LRU và dọn sạch trạng thái khi đóng, đổi tên hoặc xoá file/project.
+- **Báo lỗi trực tiếp trên dòng code & Sửa nhanh 1-click.** Đánh dấu lỗi/cảnh báo ngay trong khung soạn thảo và gợi ý sửa nhanh cho lỗi thiếu gói (`amsmath`, `amssymb`, `graphicx`…), mã hóa tiếng Việt `T5`, thiếu `\end{...}` hoặc dấu `_` chưa escape.
+- **Đồng bộ PDF tức thì, Đếm từ & Focus Mode.** Nhấn **Ctrl + J** để nhảy PDF tới đúng dòng đang soạn không cần biên dịch lại, theo dõi số từ thực (đã bỏ macro TeX) ở thanh dưới và bật **Focus Mode** (**Alt + Shift + F**) để viết tập trung.
+- **Xuất dự án linh hoạt (ZIP sạch / Thư mục / Tệp riêng lẻ).** Chọn xuất toàn bộ project sạch (tự bỏ file tạm `.aux`/`.log`/`.studio`) hoặc chọn từng file/thư mục cụ thể sang `.zip`, thư mục sạch hay file lẻ.
+- **Giao diện tinh gọn & độ mượt cao hơn.** Nút đóng tab SVG sắc nét ẩn/hiện khi rê chuột, vạch phân cách mảnh giữa các khung, typography **Be Vietnam Pro** đồng bộ và tối ưu hiệu năng gõ trên tài liệu dài.
 
 ## Tính năng
 
-- Soạn LaTeX với gợi ý lệnh, xem trước công thức, tìm và thay thế, tự lưu và khôi phục bản nháp.
-- Biên dịch bằng pdfLaTeX, XeLaTeX hoặc LuaLaTeX. Mỗi tài liệu giữ bản PDF thành công gần nhất để xem và xuất.
-- Quản lý project, nhập thư mục có sẵn và thêm hình ảnh hoặc tài liệu tham khảo.
+- Soạn LaTeX với gợi ý lệnh, xem trước công thức, báo lỗi inline + sửa nhanh, tìm và thay thế, tự lưu và khôi phục bản nháp.
+- Biên dịch bằng pdfLaTeX, XeLaTeX hoặc LuaLaTeX. Mỗi tài liệu giữ bản PDF thành công gần nhất để xem, đồng bộ hai chiều và xuất PDF/ZIP/thư mục.
+- Làm việc với nhiều project trong một cửa sổ, soạn thảo song song và tự khôi phục bố cục làm việc.
 
 ## Cài đặt
 
@@ -42,6 +42,8 @@ Khi nâng cấp, setup ưu tiên workspace đã dùng. Các bản cũ lưu ở `
 | Ctrl + Shift + O | Chuyển project |
 | Ctrl + `\` | Chia đôi khung soạn thảo |
 | Ctrl + Shift + V | Hiện hoặc ẩn PDF khi chia đôi khung |
+| Ctrl + J | Nhảy tới vị trí tương ứng trên PDF |
+| Alt + Shift + F | Bật/tắt Focus Mode |
 | Ctrl + S | Lưu |
 | Ctrl + Enter | Biên dịch |
 | Ctrl + F / Ctrl + H | Tìm / thay thế trong file đang mở |
