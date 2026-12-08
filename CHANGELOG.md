@@ -1,5 +1,12 @@
 # Lịch sử cập nhật
 
+## 2.1.1
+
+- **Tự động phục hồi file lock MiKTeX bị treo (`package-manager.lock`).** Bổ sung kiểm tra và dọn an toàn các file `package-manager.lock` rỗng hoặc thuộc tiến trình đã kết thúc trước khi cài gói, sau khi hủy/timeout tiến trình MiKTeX và tự thử lại khi gặp lỗi `invalid stoi argument`, giúp việc cài gói qua Auto Package Installer ổn định và không làm ảnh hưởng MiKTeX Console.
+- **Cô lập hoàn toàn môi trường kiểm thử E2E.** Mock đầy đủ bước biên dịch `allowAutoInstall` trong bộ test Playwright để kiểm thử tự động không bao giờ can thiệp vào bộ cài MiKTeX trên máy.
+
+**Google Drive vẫn đang trong quá trình phát triển.** Bộ cài công khai 2.1.1 chưa kèm cấu hình kết nối Google Drive.
+
 ## 2.1.0
 
 - **Tự động phát hiện & cài gói LaTeX ngay trong ứng dụng (Auto Package Installer).** Khi bạn dán (paste) một đoạn mã `.tex` từ nguồn ngoài vào trình soạn thảo hoặc biên dịch gặp lỗi thiếu gói, LaTeX Studio tự quét các lệnh `\usepackage`, `\documentclass`, `\RequirePackage`, ngôn ngữ `babel` (gồm cả `main=...`), thư viện TikZ/PGFPlots/`tcolorbox` và bật cửa sổ cài gói ngay trong app thay vì phải mở MiKTeX Console thủ công.

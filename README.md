@@ -2,16 +2,14 @@
 
 Soạn thảo LaTeX và xem PDF ngay trong một cửa sổ Windows.
 
-[Tải bộ cài Windows x64 2.1.0](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.1.0/LaTeXStudio-Setup-2.1.0.exe) · [SHA-256](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.1.0/SHA256SUMS-2.1.0.txt) · [Các phiên bản](https://github.com/tomsuhapbia/latex-studio/releases) · [Lịch sử cập nhật](CHANGELOG.md)
+[Tải bộ cài Windows x64 2.1.1](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.1.1/LaTeXStudio-Setup-2.1.1.exe) · [SHA-256](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.1.1/SHA256SUMS-2.1.1.txt) · [Các phiên bản](https://github.com/tomsuhapbia/latex-studio/releases) · [Lịch sử cập nhật](CHANGELOG.md)
 
 **Google Drive vẫn đang trong quá trình phát triển.** Bộ cài công khai chưa kèm cấu hình kết nối. Dùng **Export PDF** rồi tải file lên Drive thủ công nếu cần.
 
-## Có gì mới trong 2.1.0?
+## Có gì mới trong 2.1.1?
 
-- **Tự động phát hiện & cài gói LaTeX (Auto Package Installer).** Khi dán mã `.tex` từ nơi khác hoặc biên dịch thiếu thư viện, ứng dụng tự bật cửa sổ cài gói trực tiếp qua MiKTeX / TeX Live (hiển thị mô tả, dung lượng, tiến trình từng gói và log) rồi tự biên dịch lại mà không cần mở MiKTeX Console thủ công.
-- **Tùy chọn linh hoạt & cài nhanh 1-click.** Chọn chế độ **Ask to install**, **Auto-install** hoặc **Off** trong menu **Compiler settings**, kiểm tra gói bất cứ lúc nào bằng **Check packages…**, hoặc bấm **Install \<package\>…** ngay trên khung lỗi Diagnostics.
-- **Hỗ trợ đầy đủ phụ thuộc thực tế.** Nhận diện chính xác gói từ `package-manifests.ini` (`tikz.sty → pgf`, `subcaption.sty → caption`, `babel` với `main=...`, thư viện TikZ/PGFPlots/`tcolorbox`), bỏ qua file cục bộ, comment và khối `verbatim`.
-- **Hoàn thiện giao diện vân giấy & đa project.** Tinh chỉnh chất liệu nền giấy hạt trên cả Light/Dark mode và tối ưu hiển thị thanh tab khi mở nhiều project.
+- **Tự động phục hồi file lock MiKTeX bị treo.** Tự phát hiện và dọn an toàn `package-manager.lock` rỗng/chết PID nếu tiến trình cài gói bị ngắt giữa chừng, tự thử lại khi gặp lỗi `invalid stoi argument` để Auto Package Installer và MiKTeX Console luôn hoạt động ổn định.
+- **Kế thừa trọn bộ Auto Package Installer 2.1.0.** Tự phát hiện gói LaTeX còn thiếu khi dán mã `.tex` hoặc biên dịch lỗi, bật cửa sổ cài đặt trực tiếp qua MiKTeX / TeX Live kèm tiến trình từng gói, log chi tiết và tự biên dịch lại.
 
 ## Tính năng
 
