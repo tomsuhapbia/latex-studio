@@ -2,20 +2,20 @@
 
 Soạn thảo LaTeX và xem PDF ngay trong một cửa sổ Windows.
 
-[Tải bộ cài Windows x64 2.0.2](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.0.2/LaTeXStudio-Setup-2.0.2.exe) · [SHA-256](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.0.2/SHA256SUMS-2.0.2.txt) · [Các phiên bản](https://github.com/tomsuhapbia/latex-studio/releases) · [Lịch sử cập nhật](CHANGELOG.md)
+[Tải bộ cài Windows x64 2.1.0](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.1.0/LaTeXStudio-Setup-2.1.0.exe) · [SHA-256](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.1.0/SHA256SUMS-2.1.0.txt) · [Các phiên bản](https://github.com/tomsuhapbia/latex-studio/releases) · [Lịch sử cập nhật](CHANGELOG.md)
 
 **Google Drive vẫn đang trong quá trình phát triển.** Bộ cài công khai chưa kèm cấu hình kết nối. Dùng **Export PDF** rồi tải file lên Drive thủ công nếu cần.
 
-## Có gì mới trong 2.0.2?
+## Có gì mới trong 2.1.0?
 
-- **Báo lỗi trực tiếp trên dòng code & Sửa nhanh 1-click.** Đánh dấu lỗi/cảnh báo ngay trong khung soạn thảo và gợi ý sửa nhanh cho lỗi thiếu gói (`amsmath`, `amssymb`, `graphicx`…), mã hóa tiếng Việt `T5`, thiếu `\end{...}` hoặc dấu `_` chưa escape.
-- **Đồng bộ PDF tức thì, Đếm từ & Focus Mode.** Nhấn **Ctrl + J** để nhảy PDF tới đúng dòng đang soạn không cần biên dịch lại, theo dõi số từ thực (đã bỏ macro TeX) ở thanh dưới và bật **Focus Mode** (**Alt + Shift + F**) để viết tập trung.
-- **Xuất dự án linh hoạt (ZIP sạch / Thư mục / Tệp riêng lẻ).** Chọn xuất toàn bộ project sạch (tự bỏ file tạm `.aux`/`.log`/`.studio`) hoặc chọn từng file/thư mục cụ thể sang `.zip`, thư mục sạch hay file lẻ.
-- **Giao diện tinh gọn & độ mượt cao hơn.** Nút đóng tab SVG sắc nét ẩn/hiện khi rê chuột, vạch phân cách mảnh giữa các khung, typography **Be Vietnam Pro** đồng bộ và tối ưu hiệu năng gõ trên tài liệu dài.
+- **Tự động phát hiện & cài gói LaTeX (Auto Package Installer).** Khi dán mã `.tex` từ nơi khác hoặc biên dịch thiếu thư viện, ứng dụng tự bật cửa sổ cài gói trực tiếp qua MiKTeX / TeX Live (hiển thị mô tả, dung lượng, tiến trình từng gói và log) rồi tự biên dịch lại mà không cần mở MiKTeX Console thủ công.
+- **Tùy chọn linh hoạt & cài nhanh 1-click.** Chọn chế độ **Ask to install**, **Auto-install** hoặc **Off** trong menu **Compiler settings**, kiểm tra gói bất cứ lúc nào bằng **Check packages…**, hoặc bấm **Install \<package\>…** ngay trên khung lỗi Diagnostics.
+- **Hỗ trợ đầy đủ phụ thuộc thực tế.** Nhận diện chính xác gói từ `package-manifests.ini` (`tikz.sty → pgf`, `subcaption.sty → caption`, `babel` với `main=...`, thư viện TikZ/PGFPlots/`tcolorbox`), bỏ qua file cục bộ, comment và khối `verbatim`.
+- **Hoàn thiện giao diện vân giấy & đa project.** Tinh chỉnh chất liệu nền giấy hạt trên cả Light/Dark mode và tối ưu hiển thị thanh tab khi mở nhiều project.
 
 ## Tính năng
 
-- Soạn LaTeX với gợi ý lệnh, xem trước công thức, báo lỗi inline + sửa nhanh, tìm và thay thế, tự lưu và khôi phục bản nháp.
+- Soạn LaTeX với gợi ý lệnh, xem trước công thức, báo lỗi inline + sửa nhanh, tự động cài gói thiếu, tìm và thay thế, tự lưu và khôi phục bản nháp.
 - Biên dịch bằng pdfLaTeX, XeLaTeX hoặc LuaLaTeX. Mỗi tài liệu giữ bản PDF thành công gần nhất để xem, đồng bộ hai chiều và xuất PDF/ZIP/thư mục.
 - Làm việc với nhiều project trong một cửa sổ, soạn thảo song song và tự khôi phục bố cục làm việc.
 
@@ -42,8 +42,8 @@ Khi nâng cấp, setup ưu tiên workspace đã dùng. Các bản cũ lưu ở `
 | Ctrl + Shift + O | Chuyển project |
 | Ctrl + `\` | Chia đôi khung soạn thảo |
 | Ctrl + Shift + V | Hiện hoặc ẩn PDF khi chia đôi khung |
-| Ctrl + J | Nhảy tới vị trí tương ứng trên PDF |
-| Alt + Shift + F | Bật/tắt Focus Mode |
+| Ctrl + J | Nhảy PDF tới dòng đang soạn |
+| Alt + Shift + F | Bật / tắt Focus Mode |
 | Ctrl + S | Lưu |
 | Ctrl + Enter | Biên dịch |
 | Ctrl + F / Ctrl + H | Tìm / thay thế trong file đang mở |

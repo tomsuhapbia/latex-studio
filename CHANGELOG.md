@@ -1,5 +1,14 @@
 # Lịch sử cập nhật
 
+## 2.1.0
+
+- **Tự động phát hiện & cài gói LaTeX ngay trong ứng dụng (Auto Package Installer).** Khi bạn dán (paste) một đoạn mã `.tex` từ nguồn ngoài vào trình soạn thảo hoặc biên dịch gặp lỗi thiếu gói, LaTeX Studio tự quét các lệnh `\usepackage`, `\documentclass`, `\RequirePackage`, ngôn ngữ `babel` (gồm cả `main=...`), thư viện TikZ/PGFPlots/`tcolorbox` và bật cửa sổ cài gói ngay trong app thay vì phải mở MiKTeX Console thủ công.
+- **Ánh xạ chính xác gói MiKTeX / TeX Live & tự biên dịch lại.** Tra cứu trực tiếp `findtexmf` và danh mục `package-manifests.ini` của MiKTeX (hoặc `kpsewhich`/`tlmgr` trên TeX Live) để gom đúng tên gói (như `tikz.sty → pgf`, `subcaption.sty → caption`, `IEEEtran.cls → ieeetran`), bỏ qua comment, khối `verbatim` và file `.sty`/`.cls` cục bộ; hiển thị mô tả, dung lượng, tiến trình cài từng gói, log cài đặt và nút hủy giữa chừng, sau đó tự biên dịch lại kèm tự cài các gói phụ thuộc gián tiếp.
+- **Tùy chọn chế độ cài gói & nút cài nhanh 1-click.** Hỗ trợ 3 chế độ **Ask to install** (mặc định), **Auto-install** và **Off** trong menu **Compiler settings** (kèm nút **Check packages…**) cùng nút **Install \<package\>…** ngay trong khung lỗi Diagnostics khi biên dịch thiếu thư viện.
+- **Tinh chỉnh nền giấy hạt & thanh tab nhiều project.** Làm sắc nét hiệu ứng vân giấy (`--paper-grain` / `--chrome-grain`) trên cả chế độ sáng và tối, đồng thời kiểm thử giữ gọn thanh tab khi mở nhiều project cùng lúc.
+
+**Google Drive vẫn đang trong quá trình phát triển.** Bộ cài công khai 2.1.0 chưa kèm cấu hình kết nối Google Drive.
+
 ## 2.0.2
 
 - **Báo lỗi trực tiếp & Sửa nhanh 1-click (Inline Diagnostics & Quick Fix).** Đánh dấu lỗi/cảnh báo ngay trên dòng code trong editor, hiện tooltip giải thích kèm nút sửa nhanh cho các lỗi phổ biến (thiếu gói `amsmath`/`amssymb`/`graphicx`/`hyperref`…, thiếu mã hóa tiếng Việt `T5`, thiếu `\end{...}`, dấu `_` chưa escape).
