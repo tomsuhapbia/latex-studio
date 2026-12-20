@@ -2,14 +2,15 @@
 
 Soạn thảo LaTeX và xem PDF ngay trong một cửa sổ Windows.
 
-[Tải bộ cài Windows x64 2.1.1](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.1.1/LaTeXStudio-Setup-2.1.1.exe) · [SHA-256](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.1.1/SHA256SUMS-2.1.1.txt) · [Các phiên bản](https://github.com/tomsuhapbia/latex-studio/releases) · [Lịch sử cập nhật](CHANGELOG.md)
+[Tải bộ cài Windows x64 2.1.2](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.1.2/LaTeXStudio-Setup-2.1.2.exe) · [SHA-256](https://github.com/tomsuhapbia/latex-studio/releases/download/v2.1.2/SHA256SUMS-2.1.2.txt) · [Các phiên bản](https://github.com/tomsuhapbia/latex-studio/releases) · [Lịch sử cập nhật](CHANGELOG.md)
 
 **Google Drive vẫn đang trong quá trình phát triển.** Bộ cài công khai chưa kèm cấu hình kết nối. Dùng **Export PDF** rồi tải file lên Drive thủ công nếu cần.
 
-## Có gì mới trong 2.1.1?
+## Có gì mới trong 2.1.2?
 
-- **Tự động phục hồi file lock MiKTeX bị treo.** Tự phát hiện và dọn an toàn `package-manager.lock` rỗng/chết PID nếu tiến trình cài gói bị ngắt giữa chừng, tự thử lại khi gặp lỗi `invalid stoi argument` để Auto Package Installer và MiKTeX Console luôn hoạt động ổn định.
-- **Kế thừa trọn bộ Auto Package Installer 2.1.0.** Tự phát hiện gói LaTeX còn thiếu khi dán mã `.tex` hoặc biên dịch lỗi, bật cửa sổ cài đặt trực tiếp qua MiKTeX / TeX Live kèm tiến trình từng gói, log chi tiết và tự biên dịch lại.
+- **Giao diện đồng bộ theo phong cách Pill Dock.** Gom các nút thao tác ở **Project files**, **Source editor** vào thanh viên thuốc kèm tooltip hiển thị phím tắt dạng `<kbd>`, đồng nhất nút **Export PDF** với **Recompile** (có spinner khi đang biên dịch) và chuyển thanh điều khiển PDF thành dock kính mờ nổi.
+- **Thiết kế lại UI chia sẻ & trạng thái Google Drive.** Cải tiến hộp thoại **Share PDF on Google Drive** và popover trạng thái Drive trực quan hơn với biểu tượng trạng thái, thẻ phân nhóm rõ ràng và phản hồi sao chép liên kết tức thì.
+- **Thanh trạng thái & Diagnostics trực quan.** Bổ sung chấm màu trạng thái, badge đếm lỗi/cảnh báo trên **Compilation results** và nút pill chọn file chính (`Main · ...`).
 
 ## Tính năng
 

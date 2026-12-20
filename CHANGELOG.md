@@ -1,5 +1,13 @@
 # Lịch sử cập nhật
 
+## 2.1.2
+
+- **Làm mới giao diện chia sẻ & trạng thái Google Drive.** Thiết kế lại hộp thoại **Share PDF on Google Drive** (banner trạng thái quyền truy cập trực quan, thẻ Link access và Add people bo tròn hiện đại, nút sao chép liên kết có phản hồi dấu tick xanh) và popover trạng thái Drive (icon trạng thái theo màu, thẻ thông tin chi tiết và nút **Share PDF…** nổi bật).
+- **Thanh công cụ dạng Pill Dock & thanh điều khiển PDF nổi.** Gom cụm nút thao tác ở **Project files** và **Source editor** vào thanh dock viên thuốc với nút tròn mềm mại và tooltip nổi hiển thị phím tắt dạng `<kbd>`; đồng bộ nút **Export PDF** cùng kiểu pill với **Recompile** (có spinner khi đang biên dịch), đồng bộ nút ẩn/hiện sidebar và thêm tab project; chuyển thanh điều khiển PDF (`- 100% + 🔍 | trang`) thành dock kính mờ nổi gọn gàng ở đáy khung xem PDF.
+- **Nâng cấp thanh trạng thái & Diagnostics.** Bổ sung chấm màu trạng thái biên dịch, nút pill chọn file chính (`Main · ...`) có icon tài liệu, cùng chấm trạng thái và badge đếm số lỗi/cảnh báo ngay trên tiêu đề **Compilation results**.
+
+**Google Drive vẫn đang trong quá trình phát triển.** Bộ cài công khai 2.1.2 chưa kèm cấu hình kết nối Google Drive.
+
 ## 2.1.1
 
 - **Tự động phục hồi file lock MiKTeX bị treo (`package-manager.lock`).** Bổ sung kiểm tra và dọn an toàn các file `package-manager.lock` rỗng hoặc thuộc tiến trình đã kết thúc trước khi cài gói, sau khi hủy/timeout tiến trình MiKTeX và tự thử lại khi gặp lỗi `invalid stoi argument`, giúp việc cài gói qua Auto Package Installer ổn định và không làm ảnh hưởng MiKTeX Console.
